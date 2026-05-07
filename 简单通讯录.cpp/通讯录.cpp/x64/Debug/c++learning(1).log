@@ -1,0 +1,3 @@
+﻿  solution.cpp
+C:\Users\zhouh\source\repos\c++learning(1)\solution.cpp(217,15): warning C4553: “==”: 未使用表达式结果；是否打算使用“=”?
+  c++learning(1).vcxproj -> C:\Users\zhouh\source\repos\c++learning(1)\x64\Debug\通讯录.cpp.exe
